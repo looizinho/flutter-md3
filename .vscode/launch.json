@@ -1,0 +1,38 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Web",
+      "request": "launch",
+      "deviceId": "chrome",
+      "type": "dart"
+    },
+    {
+      "name": "macOS",
+      "request": "launch",
+      "deviceId": "macos",
+      "type": "dart"
+    },
+    {
+      "name": "iOS",
+      "request": "launch",
+      "deviceId": "00008030-001455120E89802E",
+      "type": "dart"
+    },
+    {
+      "name": "flutter_application_1 (profile mode)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile"
+    },
+    {
+      "name": "flutter_application_1 (release mode)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release"
+    }
+  ]
+}
